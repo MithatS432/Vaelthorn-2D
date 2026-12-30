@@ -1,0 +1,27 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Pp]rofiler[Cc]aptures/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+.vs/
+.idea/
+.vscode/
+# Demo-licensed font: kept on disk, not in the repo
+/Assets/Font Types/CSAliceMono*
+# Asset Store pack (Magic Effects FREE): kept on disk, not in the repo
+/Assets/VFX/Magic effects pack/
+/Assets/VFX/Magic effects pack.meta
+# Design notes: kept on disk, not in the repo
+/Docs/
+# Downloaded sounds (Pixabay, Mixkit): kept on disk, not in the repo
+/Assets/Audio/BackgroundMusic.mp3*
+/Assets/Audio/Card Flick.wav*
+/Assets/Audio/ChooseScreen.mp3*
