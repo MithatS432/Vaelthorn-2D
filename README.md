@@ -13,6 +13,15 @@
 
 ---
 
+## ⬇️ Download
+
+**[Download Vaelthorn 2D for Windows](https://github.com/MithatS432/Vaelthorn-2D/releases/latest)**
+
+1. Download `Vaelthorn.zip` and extract it
+2. Run `Vaelthorn-2D.exe`
+
+---
+
 ## 🎯 Core Gameplay Loop
 
 - Choose your kingdom, your rival's kingdom and one of 3 difficulty levels
