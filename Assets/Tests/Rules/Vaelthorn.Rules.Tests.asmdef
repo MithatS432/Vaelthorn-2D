@@ -1,0 +1,14 @@
+{
+    "name": "Vaelthorn.Rules.Tests",
+    "rootNamespace": "Vaelthorn.Rules.Tests",
+    "references": [
+        "Vaelthorn.Rules",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [ "Editor" ],
+    "overrideReferences": true,
+    "precompiledReferences": [ "nunit.framework.dll" ],
+    "autoReferenced": false,
+    "defineConstraints": [ "UNITY_INCLUDE_TESTS" ]
+}

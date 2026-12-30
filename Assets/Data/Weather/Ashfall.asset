@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54c43ef88bef148468d1b88898d4dabd, type: 3}
+  m_Name: Ashfall
+  m_EditorClassIdentifier: Vaelthorn.Game::Vaelthorn.Game.WeatherData
+  weather: 2
+  displayName: Ashfall
+  description: Ranged troops on both sides lose {0} power until the round ends, but never drop below 1. Heroes are safe.
+  art: {fileID: 21300000, guid: 123723b1debae0b45adf48b5851a32d7, type: 3}
+  tint: {r: 1, g: 0.5803922, b: 0.34509805, a: 1}
+  sound: {fileID: 8300000, guid: b4ff1c57fb68b5744948f1af86be3083, type: 3}

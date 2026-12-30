@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 126839a1336c9214187081f59a8f3707, type: 3}
+  m_Name: ImperialBanner
+  m_EditorClassIdentifier: Vaelthorn.Game::Vaelthorn.Game.KingAbilityData
+  ability: 0
+  displayName: Imperial Banner
+  description: Units in one of your rows gain {0} power until the round ends. Heroes gain nothing.
+  prompt: Click one of your glowing rows
+  art: {fileID: 21300000, guid: 139a54ecd12a4ee4f857b5ecb74141ed, type: 3}
+  sound: {fileID: 8300000, guid: 8ff717c03387c434a96d2b620cc72096, type: 3}

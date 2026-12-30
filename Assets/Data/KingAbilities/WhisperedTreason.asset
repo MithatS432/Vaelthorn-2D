@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 126839a1336c9214187081f59a8f3707, type: 3}
+  m_Name: WhisperedTreason
+  m_EditorClassIdentifier: Vaelthorn.Game::Vaelthorn.Game.KingAbilityData
+  ability: 11
+  displayName: Whispered Treason
+  description: A unit with {0} power or less leaves your rival and joins your side. Heroes never turn.
+  prompt: Click the glowing unit you want to win over
+  art: {fileID: 21300000, guid: 1695f48c294935b44bd8844dd5095f2a, type: 3}
+  sound: {fileID: 8300000, guid: 9897e307870b1af4a9c336748dafc192, type: 3}

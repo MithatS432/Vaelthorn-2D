@@ -1,0 +1,384 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17d0b580fe6c92e488f06225f0932d62, type: 3}
+  m_Name: Valtherion
+  m_EditorClassIdentifier: Vaelthorn.Game::Vaelthorn.Game.KingdomData
+  shortName: Valtherion
+  displayName: Valtherion Empire
+  playstyle: Soldiers in the same row make each other stronger.
+  primary: {r: 0.65882355, g: 0.11764706, b: 0.15686275, a: 1}
+  accent: {r: 0.9411765, g: 0.77254903, b: 0.40784314, a: 1}
+  banner: {fileID: 21300000, guid: e8ed00eec964cda4da2193eb0c7aaaa2, type: 3}
+  ruler: {fileID: 21300000, guid: 316d7c6d2a8d0b1478f90568ebaca9bb, type: 3}
+  emblem: {fileID: 21300000, guid: 7056a9cedaeeeee4f9a2797a0fa0ed18, type: 3}
+  faceCenter: {x: 0.51, y: 0.8}
+  faceWidth: 0.46
+  cards:
+  - name: Sir Aldric
+    kind: 1
+    row: 0
+    power: 8
+    pair: 0
+    skill: 1
+    skillText: All your troops in the melee row gain {0} power while he stands.
+    quote: Lift your heads. The Empire is watching.
+    art: {fileID: 21300000, guid: abdddff04135c7045a2371a376f00c04, type: 3}
+  - name: Royal Champion
+    kind: 1
+    row: 0
+    power: 9
+    pair: 0
+    skill: 2
+    skillText: Guards the strongest troop in your melee row. Nothing can harm it until the round ends.
+    quote: Stand behind me. That is an order.
+    art: {fileID: 21300000, guid: 40f49ba401d6aed4583f65e62002b5a5, type: 3}
+  - name: High Commander
+    kind: 1
+    row: 1
+    power: 10
+    pair: 0
+    skill: 3
+    skillText: The weakest troop in each of your rows gains {0} power.
+    quote: There are no weak soldiers, only badly placed ones.
+    art: {fileID: 21300000, guid: 49d62af2d9fd07746b97b2ffab58d96c, type: 3}
+  - name: Siege Marshal Varek
+    kind: 1
+    row: 2
+    power: 12
+    pair: 0
+    skill: 4
+    skillText: The strongest unit in your siege row gains {0} power.
+    quote: Give me three stones and I will give you their gate.
+    art: {fileID: 21300000, guid: 7995ecc67e2a61f4da0152bf638cb114, type: 3}
+  - name: Night Watchman
+    kind: 0
+    row: 0
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: All is well. I say that every hour and hope it is true.
+    art: {fileID: 21300000, guid: 745eb68ce069991479f00f8d38587340, type: 3}
+  - name: Standard Bearer
+    kind: 0
+    row: 0
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: If I fall, catch the banner first.
+    art: {fileID: 21300000, guid: 719b429ee431ec6478b99f3193df000d, type: 3}
+  - name: Crimson Legionnaire
+    kind: 0
+    row: 0
+    power: 4
+    pair: 1
+    skill: 0
+    skillText: 
+    quote: I would give my life for this Empire.
+    art: {fileID: 21300000, guid: 6ba0696e9049e5f4887dfe84cc6955fa, type: 3}
+  - name: Royal Gate Guard
+    kind: 0
+    row: 0
+    power: 4
+    pair: 1
+    skill: 0
+    skillText: 
+    quote: Nobody passes. Not even the ones who say please.
+    art: {fileID: 21300000, guid: 728dfd2cf78095b498c8052bc99946ee, type: 3}
+  - name: Shieldline Veteran
+    kind: 0
+    row: 0
+    power: 5
+    pair: 2
+    skill: 0
+    skillText: 
+    quote: Twenty years in the front rank. The trick is to stay in it.
+    art: {fileID: 21300000, guid: 8205ad6c74cd5d0429cdeff2cf2d8238, type: 3}
+  - name: Spearwall Guard
+    kind: 0
+    row: 0
+    power: 5
+    pair: 2
+    skill: 0
+    skillText: 
+    quote: My spear, his shield. Come and try.
+    art: {fileID: 21300000, guid: aa678e7f0ffdc384f8f288036bd87f3b, type: 3}
+  - name: Vanguard Duelist
+    kind: 0
+    row: 0
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: First over the wall, last to boast about it.
+    art: {fileID: 21300000, guid: 3a40a42f59f58694ba17c74a2850255c, type: 3}
+  - name: Battle Sergeant
+    kind: 0
+    row: 0
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: You can be afraid. You cannot be late.
+    art: {fileID: 21300000, guid: 5084e7140accf1843864f4842940a5b8, type: 3}
+  - name: Axe Breaker
+    kind: 0
+    row: 0
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: A shield is just a door that needs persuading.
+    art: {fileID: 21300000, guid: e2254beef680e1b40ab16e70ac980f26, type: 3}
+  - name: Greatsword Knight
+    kind: 0
+    row: 0
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I only need to swing it once.
+    art: {fileID: 21300000, guid: 5c388f5f1c0c7884abd3da7bda95148f, type: 3}
+  - name: Forest Scout
+    kind: 0
+    row: 1
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: They are two hills away, and they are loud.
+    art: {fileID: 21300000, guid: 50fd251aab5e15f4eac9c0cf34d7d3aa, type: 3}
+  - name: Signal Officer
+    kind: 0
+    row: 1
+    power: 3
+    pair: 3
+    skill: 0
+    skillText: 
+    quote: One flag for loose. Two flags for run.
+    art: {fileID: 21300000, guid: e2acdefad6908444b8584c2e5a386fbe, type: 3}
+  - name: Javelin Thrower
+    kind: 0
+    row: 1
+    power: 3
+    pair: 3
+    skill: 0
+    skillText: 
+    quote: Wave the flag and I will do the rest.
+    art: {fileID: 21300000, guid: e67675e75db0b854297401795cb08100, type: 3}
+  - name: Royal Marksman
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I was told to aim for the plume.
+    art: {fileID: 21300000, guid: e8abc54ae82b9b14fac579c661e5afe1, type: 3}
+  - name: Crimson Crossbowman
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Slow to load. Slower to forgive.
+    art: {fileID: 21300000, guid: f4a06c8c5398d2347b61bcafc8507b24, type: 3}
+  - name: Rampart Archer
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: From up here every army looks small.
+    art: {fileID: 21300000, guid: 59188259cca926d49b76cde2951b34d1, type: 3}
+  - name: Pavise Archer
+    kind: 0
+    row: 1
+    power: 5
+    pair: 4
+    skill: 0
+    skillText: 
+    quote: Shoot from behind my shield. There is room for two.
+    art: {fileID: 21300000, guid: 096861eeb3cd9614699107b475133718, type: 3}
+  - name: Flame Archer
+    kind: 0
+    row: 1
+    power: 5
+    pair: 4
+    skill: 0
+    skillText: 
+    quote: Winter is long. I bring my own light.
+    art: {fileID: 21300000, guid: 00fa911d7ef8c6c4f82bb162df20c7f7, type: 3}
+  - name: Veteran Longbowman
+    kind: 0
+    row: 1
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: My eyes are failing. My arrows have not noticed.
+    art: {fileID: 21300000, guid: a12ace293e5fd0c49bff58d058d9f72e, type: 3}
+  - name: Mounted Archer
+    kind: 0
+    row: 1
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Stand still? I never learned how.
+    art: {fileID: 21300000, guid: bb457a84c635d574c9e8f2c2dff0f201, type: 3}
+  - name: Supply Wagon
+    kind: 0
+    row: 2
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: An army marches on my wheels.
+    art: {fileID: 21300000, guid: f6ac5af31ce9e7848b9da3565595b8de, type: 3}
+  - name: Siege Mantlet
+    kind: 0
+    row: 2
+    power: 4
+    pair: 5
+    skill: 0
+    skillText: 
+    quote: Push slowly. Pray quickly.
+    art: {fileID: 21300000, guid: 09523462c288160419782d80b87b9f20, type: 3}
+  - name: Boiling Cauldron
+    kind: 0
+    row: 2
+    power: 4
+    pair: 5
+    skill: 0
+    skillText: 
+    quote: Soup for us in the morning. Pitch for them at noon.
+    art: {fileID: 21300000, guid: a5a3d32aa2e370e4186176280149e8ea, type: 3}
+  - name: War Wagon
+    kind: 0
+    row: 2
+    power: 5
+    pair: 6
+    skill: 0
+    skillText: 
+    quote: We brought the castle with us.
+    art: {fileID: 21300000, guid: ef094370516e5174cad666b55f8c3749, type: 3}
+  - name: Imperial Ballista
+    kind: 0
+    row: 2
+    power: 5
+    pair: 6
+    skill: 0
+    skillText: 
+    quote: One bolt, one tower, one good morning.
+    art: {fileID: 21300000, guid: 10bb03d7c7c3c0148b0621f2a248f57c, type: 3}
+  - name: Crimson Trebuchet
+    kind: 0
+    row: 2
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: You will hear it after it lands.
+    art: {fileID: 21300000, guid: 00f8f6d85f72a2446a2efef86248f5e9, type: 3}
+  - name: Burning Catapult
+    kind: 0
+    row: 2
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Mind the sparks. They are meant for someone else.
+    art: {fileID: 21300000, guid: 46fb38ca22d103f4986a5d7c3f21f6dd, type: 3}
+  - name: Siege Tower
+    kind: 0
+    row: 2
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Forty steps up, and then the hard part.
+    art: {fileID: 21300000, guid: 2d7849fb6f659904095a0827cbcbe2fb, type: 3}
+  - name: Iron Ram
+    kind: 0
+    row: 2
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Knock once. Knock like you mean it.
+    art: {fileID: 21300000, guid: 89bd19ba231cf0143a8b15d06fdff604, type: 3}
+  - name: Lionfire Projector
+    kind: 0
+    row: 2
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: When the lion opens its mouth, look away.
+    art: {fileID: 21300000, guid: 092773821dd206b469b0abb274e32c35, type: 3}
+  - name: False Monk
+    kind: 2
+    row: 0
+    power: 1
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Bless you, my son. How many guards are at the gate?
+    art: {fileID: 21300000, guid: 16db24df82a919a42836dda0c43f7e3d, type: 3}
+  - name: Raven Keeper
+    kind: 2
+    row: 1
+    power: 1
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: My birds go everywhere. Nobody counts birds.
+    art: {fileID: 21300000, guid: 8f93ba8493522a64b8e7d4a8212df15d, type: 3}
+  - name: Imperial Informant
+    kind: 2
+    row: 1
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I sell secrets by weight. Yours are heavy.
+    art: {fileID: 21300000, guid: dfb22f31017f8884387e62c33c71f714, type: 3}
+  - name: Masked Courtier
+    kind: 2
+    row: 0
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: At court, everybody wears a mask. Mine is only honest about it.
+    art: {fileID: 21300000, guid: 36282c58efbf3eb488d1f874c087d1c2, type: 3}
+  - name: Rooftop Shadow
+    kind: 2
+    row: 2
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: You locked the door. How thoughtful.
+    art: {fileID: 21300000, guid: 1d7531ae44bd22049859c2f6caf7d796, type: 3}
+  abilities:
+  - {fileID: 11400000, guid: 6184bfa3bb0d542488e1550d5f1c64fb, type: 2}
+  - {fileID: 11400000, guid: 22eb6e1f6dcc5c2439bc7388978c0696, type: 2}
+  - {fileID: 11400000, guid: 0d9515f9672988f44ae442dd2bf77b79, type: 2}
+  victory: {fileID: 11400000, guid: 12c973982a50d1a4c8a3898feebacaa6, type: 2}
+  defeat: {fileID: 11400000, guid: fed53666b83325842986d1766b6a49a5, type: 2}
+  heroEffect: {fileID: 1022977954461550707, guid: deb0865f05db00c4f8862758ad137995, type: 3}
+  heroSound: {fileID: 8300000, guid: 7733d90c53a2fa544831c7a28494cc48, type: 3}

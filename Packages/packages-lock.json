@@ -206,6 +206,12 @@
       "dependencies": {},
       "url": "https://packages.unity.com"
     },
+    "com.unity.performance.profile-analyzer": {
+      "version": "file:com.unity.performance.profile-analyzer",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
     "com.unity.pipeline": {
       "version": "1.2.0",
       "depth": 0,

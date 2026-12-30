@@ -1,0 +1,384 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17d0b580fe6c92e488f06225f0932d62, type: 3}
+  m_Name: Eldoria
+  m_EditorClassIdentifier: Vaelthorn.Game::Vaelthorn.Game.KingdomData
+  shortName: Eldoria
+  displayName: Eldoria Kingdom
+  playstyle: Heals wounded units and strengthens its allies.
+  primary: {r: 0.09019608, g: 0.4627451, b: 0.2901961, a: 1}
+  accent: {r: 0.827451, g: 0.8627451, b: 0.89411765, a: 1}
+  banner: {fileID: 21300000, guid: 4ef05bf6f4d6d344bbe8c02d1571732c, type: 3}
+  ruler: {fileID: 21300000, guid: de66627d99f921848b4424bde97f80e9, type: 3}
+  emblem: {fileID: 21300000, guid: a169fd3b08e81c54fbdee73da913d252, type: 3}
+  faceCenter: {x: 0.49, y: 0.715}
+  faceWidth: 0.42
+  cards:
+  - name: Sir Thalor
+    kind: 1
+    row: 0
+    power: 8
+    pair: 0
+    skill: 5
+    skillText: Calls a soldier with {0} power or less from your deck to its row.
+    quote: I blow the horn once. The forest answers.
+    art: {fileID: 21300000, guid: a758f9e9bdce69a4aa749ef2fa7e37fb, type: 3}
+  - name: Sylvara
+    kind: 1
+    row: 1
+    power: 9
+    pair: 0
+    skill: 7
+    skillText: Your rival's strongest troop loses {0} power, but never drops below 1.
+    quote: You will not hear it. That is the only mercy I offer.
+    art: {fileID: 21300000, guid: 5b26089b8767b0e458338078bdd995ce, type: 3}
+  - name: Elarion the Ancient
+    kind: 1
+    row: 2
+    power: 10
+    pair: 0
+    skill: 8
+    skillText: The strongest unit in your siege row takes root and stays for the next round.
+    quote: Storms pass. Roots remain.
+    art: {fileID: 21300000, guid: 553dcdc0987a3524bb5fa7e3215ff5db, type: 3}
+  - name: Forest Guardian
+    kind: 1
+    row: 0
+    power: 12
+    pair: 0
+    skill: 6
+    skillText: No weather can reach your melee row while the guardian stands.
+    quote: I was a seed when your mountains were young.
+    art: {fileID: 21300000, guid: 25203bf6dd362a44dada37f696ceecaa, type: 3}
+  - name: Grove Healer
+    kind: 0
+    row: 0
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Hold still. The moss does not bite.
+    art: {fileID: 21300000, guid: 6ce1a3b05886a9d47850ce10c51e27c1, type: 3}
+  - name: Mosscloak Sentinel
+    kind: 0
+    row: 0
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: You walked past me twice today.
+    art: {fileID: 21300000, guid: 4554bd9f2c1f6f84089140d26c5a6be3, type: 3}
+  - name: Silverblade Dancer
+    kind: 0
+    row: 0
+    power: 4
+    pair: 7
+    skill: 0
+    skillText: 
+    quote: Keep them busy, spearman. I need three steps.
+    art: {fileID: 21300000, guid: e8dfa8896840482419649f471d33bc32, type: 3}
+  - name: Grove Spearman
+    kind: 0
+    row: 0
+    power: 4
+    pair: 7
+    skill: 0
+    skillText: 
+    quote: For the grove, and for everyone who sleeps under it.
+    art: {fileID: 21300000, guid: 511d744b026652b4697c0aa06c6338b0, type: 3}
+  - name: Thornwatch Guardian
+    kind: 0
+    row: 0
+    power: 5
+    pair: 8
+    skill: 0
+    skillText: 
+    quote: The oak stops them. The thorns explain why.
+    art: {fileID: 21300000, guid: 4c3a32814de922b459fa782266b22c3b, type: 3}
+  - name: Oakshield Defender
+    kind: 0
+    row: 0
+    power: 5
+    pair: 8
+    skill: 0
+    skillText: 
+    quote: This shield still grows a leaf every spring.
+    art: {fileID: 21300000, guid: 8f1b8399f4e22f3419ce81ae4a399a52, type: 3}
+  - name: Barkskin Warrior
+    kind: 0
+    row: 0
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Cut me and I will count the rings for you.
+    art: {fileID: 21300000, guid: e747b25aa3e5c4a409146a60cbd071c5, type: 3}
+  - name: Rootfist Brawler
+    kind: 0
+    row: 0
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Swords break. Roots only bend.
+    art: {fileID: 21300000, guid: 52cc823a8ca06b2489c8be45b6ec6d25, type: 3}
+  - name: Staghorn Axeman
+    kind: 0
+    row: 0
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The stag gave me his crown. I will not waste it.
+    art: {fileID: 21300000, guid: a9bf2d27919c0da4aa6fe44282d08c76, type: 3}
+  - name: Bearfriend Warrior
+    kind: 0
+    row: 0
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: She is not my pet. We are both here of our own will.
+    art: {fileID: 21300000, guid: 7c5f7dc4be08ec04bba1d095332a87aa, type: 3}
+  - name: Hawk Handler
+    kind: 0
+    row: 1
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: She sees them. Now I do too.
+    art: {fileID: 21300000, guid: b7a49b09eadc6c5488cffe95200aabf7, type: 3}
+  - name: Leaf Spellcaster
+    kind: 0
+    row: 1
+    power: 3
+    pair: 9
+    skill: 0
+    skillText: 
+    quote: A word to the leaf, a whisper to the thorn.
+    art: {fileID: 21300000, guid: 5038ced1a2da96841bed06d5b26bac94, type: 3}
+  - name: Thorn Javelineer
+    kind: 0
+    row: 1
+    power: 3
+    pair: 9
+    skill: 0
+    skillText: 
+    quote: She enchants them. I throw them. It works.
+    art: {fileID: 21300000, guid: ac71fb7e495a99d468fcfc20bb24e70b, type: 3}
+  - name: Sunlit Huntress
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I hunt at noon, when they think it is safe.
+    art: {fileID: 21300000, guid: 3486d8990a17f4249adfbec3b9f2fd39, type: 3}
+  - name: Firefly Archer
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Follow the small lights. Our enemies did.
+    art: {fileID: 21300000, guid: f891049ad944e1641ae335fbe73b66e7, type: 3}
+  - name: Mist Ranger
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: If you can see me, the mist was my idea.
+    art: {fileID: 21300000, guid: f5172cd7d6bc859469211016bd84a6c1, type: 3}
+  - name: Silverleaf Longbowman
+    kind: 0
+    row: 1
+    power: 5
+    pair: 10
+    skill: 0
+    skillText: 
+    quote: She waits for the moon. I wait for her.
+    art: {fileID: 21300000, guid: 2dd6397b64894d44e9688463899dc73d, type: 3}
+  - name: Moonveil Archer
+    kind: 0
+    row: 1
+    power: 5
+    pair: 10
+    skill: 0
+    skillText: 
+    quote: The moon lends me her light and never asks why.
+    art: {fileID: 21300000, guid: b4cada6d35703f34ebfc59af2e234024, type: 3}
+  - name: Stagrider Archer
+    kind: 0
+    row: 1
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: No path is too narrow for a stag.
+    art: {fileID: 21300000, guid: 55f4a653ff4db7042b3ed36f62ca7c98, type: 3}
+  - name: Canopy Sniper
+    kind: 0
+    row: 1
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Nobody ever looks up.
+    art: {fileID: 21300000, guid: 071f4ead4b622034dbc14134e91207b9, type: 3}
+  - name: Moonwell Wagon
+    kind: 0
+    row: 2
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Careful with the wheels. That water is older than we are.
+    art: {fileID: 21300000, guid: 939836624d5810f48a3b85332a4ab8e1, type: 3}
+  - name: Seed Mortar
+    kind: 0
+    row: 2
+    power: 4
+    pair: 11
+    skill: 0
+    skillText: 
+    quote: We do not bombard. We plant from far away.
+    art: {fileID: 21300000, guid: 404a2fc00d2ca374c8575ece2d67bdb2, type: 3}
+  - name: Thorn Ballista
+    kind: 0
+    row: 2
+    power: 4
+    pair: 11
+    skill: 0
+    skillText: 
+    quote: The mortar sows. I prune.
+    art: {fileID: 21300000, guid: 57e024870f936db4b88ec94d8ed0435b, type: 3}
+  - name: Spore Catapult
+    kind: 0
+    row: 2
+    power: 5
+    pair: 12
+    skill: 0
+    skillText: 
+    quote: Hold your breath. No, longer than that.
+    art: {fileID: 21300000, guid: 82b98cdf72213f54ab4dec2c3cc6c7fc, type: 3}
+  - name: Bramble Roller
+    kind: 0
+    row: 2
+    power: 5
+    pair: 12
+    skill: 0
+    skillText: 
+    quote: Downhill is my favourite direction.
+    art: {fileID: 21300000, guid: 3bfb76200793adc449255dd7d7d15267, type: 3}
+  - name: Staghead Ram
+    kind: 0
+    row: 2
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: It lowered its head. The gate should have too.
+    art: {fileID: 21300000, guid: f4a4b62149fd8e3479c2d3cd22574661, type: 3}
+  - name: Grove Tower
+    kind: 0
+    row: 2
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: We did not build it. We asked, and it grew.
+    art: {fileID: 21300000, guid: 364aa61c78918314b8edd3cde520c9f4, type: 3}
+  - name: Ancient Root Thrower
+    kind: 0
+    row: 2
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: It wants its boulders back when we are done.
+    art: {fileID: 21300000, guid: 645b845c18125a049bd132a7f8aea0d3, type: 3}
+  - name: Mossback Fortress
+    kind: 0
+    row: 2
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: It walks slowly because nothing has ever chased it.
+    art: {fileID: 21300000, guid: 41f0d9103138c0b48b3a732d3239bec2, type: 3}
+  - name: Oaken Colossus
+    kind: 0
+    row: 2
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: It slept for a century. You woke it with axes.
+    art: {fileID: 21300000, guid: 011596b558d0b4845819bbc8f6451032, type: 3}
+  - name: Herb Peddler
+    kind: 2
+    row: 0
+    power: 1
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: This one helps you sleep. So does this one, but longer.
+    art: {fileID: 21300000, guid: 0afdc495c41391a45a02ca81dddc17e8, type: 3}
+  - name: Owl Watcher
+    kind: 2
+    row: 1
+    power: 1
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: She turns her head. I turn the page.
+    art: {fileID: 21300000, guid: 4e7118083182dc54baa2fdca23b78581, type: 3}
+  - name: River Shade
+    kind: 2
+    row: 0
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The river hears every bridge, and I hear the river.
+    art: {fileID: 21300000, guid: b4404399fb5d8bd46b4213dc11abba39, type: 3}
+  - name: Whisperleaf
+    kind: 2
+    row: 1
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Leaves fall in your camp too.
+    art: {fileID: 21300000, guid: 36bb841cf0776ef44a820c247999d67e, type: 3}
+  - name: Foxmask Infiltrator
+    kind: 2
+    row: 2
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I left the henhouse exactly as I found it. Almost.
+    art: {fileID: 21300000, guid: 39d86178ea78c784dbe73ea659e8705a, type: 3}
+  abilities:
+  - {fileID: 11400000, guid: b021b785e02c9f546babcffda88042c5, type: 2}
+  - {fileID: 11400000, guid: 31576285adf003c418793b6e8f5a2a22, type: 2}
+  - {fileID: 11400000, guid: 6f59c15be68ce16449ef991d25160fb1, type: 2}
+  victory: {fileID: 11400000, guid: 9cad678f55f2ad04ea806116018999c9, type: 2}
+  defeat: {fileID: 11400000, guid: facbb33a84f7e594e869bf4af4a6d694, type: 2}
+  heroEffect: {fileID: 3056978394845883602, guid: 26fbeb3d434f8a04ea7cecdb655a3810, type: 3}
+  heroSound: {fileID: 8300000, guid: 8d0ec1fa26837d644af62e761eab69f8, type: 3}

@@ -1,0 +1,1745 @@
+fileFormatVersion: 2
+guid: c55084135d6a8b04aa28fa99d7e477bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3046554714979073812
+    second: ArrivalShapes_0
+  - first:
+      213: 5737240622036477405
+    second: ArrivalShapes_1
+  - first:
+      213: 8963979676383538609
+    second: ArrivalShapes_2
+  - first:
+      213: 4258217451167483102
+    second: ArrivalShapes_3
+  - first:
+      213: 4746117735019127191
+    second: ArrivalShapes_4
+  - first:
+      213: -5934279964223402481
+    second: ArrivalShapes_5
+  - first:
+      213: 7732855161241287956
+    second: ArrivalShapes_6
+  - first:
+      213: -5205824449185497425
+    second: ArrivalShapes_7
+  - first:
+      213: -3853459383694074728
+    second: ArrivalShapes_8
+  - first:
+      213: 6447992995093162247
+    second: ArrivalShapes_9
+  - first:
+      213: 4044907958100686671
+    second: ArrivalShapes_10
+  - first:
+      213: -5084713775207743787
+    second: ArrivalShapes_11
+  - first:
+      213: -5192365481895321249
+    second: ArrivalShapes_12
+  - first:
+      213: 4219902711048921058
+    second: ArrivalShapes_13
+  - first:
+      213: 3722308099571586594
+    second: ArrivalShapes_14
+  - first:
+      213: 4128684973083643031
+    second: ArrivalShapes_15
+  - first:
+      213: -6241976597054448684
+    second: ArrivalShapes_16
+  - first:
+      213: 3439301255993998704
+    second: ArrivalShapes_17
+  - first:
+      213: -3053544086722995047
+    second: ArrivalShapes_18
+  - first:
+      213: -4202288051710722484
+    second: ArrivalShapes_19
+  - first:
+      213: -2595344072289924615
+    second: ArrivalShapes_20
+  - first:
+      213: -6834325633152371116
+    second: ArrivalShapes_21
+  - first:
+      213: 6744322357955782226
+    second: ArrivalShapes_22
+  - first:
+      213: -2307169510842675288
+    second: ArrivalShapes_23
+  - first:
+      213: -9137666858977897315
+    second: ArrivalShapes_24
+  - first:
+      213: 8275750878759661310
+    second: ArrivalShapes_25
+  - first:
+      213: -3312108437137862773
+    second: ArrivalShapes_26
+  - first:
+      213: -1598001274432115308
+    second: ArrivalShapes_27
+  - first:
+      213: 2745816770693794901
+    second: ArrivalShapes_28
+  - first:
+      213: -2393220586801982458
+    second: ArrivalShapes_29
+  - first:
+      213: 9184191472501568827
+    second: ArrivalShapes_30
+  - first:
+      213: 9221307504684633317
+    second: ArrivalShapes_31
+  - first:
+      213: -8343564515922084549
+    second: ArrivalShapes_32
+  - first:
+      213: -5875987543492975542
+    second: ArrivalShapes_33
+  - first:
+      213: 4708767390824330822
+    second: ArrivalShapes_34
+  - first:
+      213: -8511151675100331761
+    second: ArrivalShapes_35
+  - first:
+      213: -8121986389345349976
+    second: ArrivalShapes_36
+  - first:
+      213: -4238013241887373496
+    second: ArrivalShapes_37
+  - first:
+      213: -2872339820958671979
+    second: ArrivalShapes_38
+  - first:
+      213: 795718184904523785
+    second: ArrivalShapes_39
+  - first:
+      213: 4787207354166909430
+    second: ArrivalShapes_40
+  - first:
+      213: 6245633943337776741
+    second: ArrivalShapes_41
+  - first:
+      213: 3370097266186988728
+    second: ArrivalShapes_42
+  - first:
+      213: 3573721877786087813
+    second: ArrivalShapes_43
+  - first:
+      213: 7931918830714459019
+    second: ArrivalShapes_44
+  - first:
+      213: -3172636770918773657
+    second: ArrivalShapes_45
+  - first:
+      213: 3395091733426977516
+    second: ArrivalShapes_46
+  - first:
+      213: 6300017524175293644
+    second: ArrivalShapes_47
+  - first:
+      213: 2983067154604846030
+    second: ArrivalShapes_48
+  - first:
+      213: -6085899916047094225
+    second: ArrivalShapes_49
+  - first:
+      213: -80715398540632305
+    second: ArrivalShapes_50
+  - first:
+      213: 7534744616461522535
+    second: ArrivalShapes_51
+  - first:
+      213: 5435058137050924263
+    second: ArrivalShapes_52
+  - first:
+      213: 4167426650834492167
+    second: ArrivalShapes_53
+  - first:
+      213: 1365098802214552474
+    second: ArrivalShapes_54
+  - first:
+      213: -1918241339156972890
+    second: ArrivalShapes_55
+  - first:
+      213: -1091176824249441457
+    second: ArrivalShapes_56
+  - first:
+      213: -883488266553766813
+    second: ArrivalShapes_57
+  - first:
+      213: 6299252116415294690
+    second: ArrivalShapes_58
+  - first:
+      213: 4534372075277020801
+    second: ArrivalShapes_59
+  - first:
+      213: -7316889347274970075
+    second: ArrivalShapes_60
+  - first:
+      213: -2594636130228502465
+    second: ArrivalShapes_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ArrivalShapes_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1560
+        width: 464
+        height: 464
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce081e8c0a678b5d0800000000000000
+      internalID: -3046554714979073812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_1
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1618
+        width: 231
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5ec63d2f5ce9f40800000000000000
+      internalID: 5737240622036477405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_2
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1795
+        width: 159
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd69a0c504766c70800000000000000
+      internalID: 8963979676383538609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1795
+        width: 184
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed40539f53a381b30800000000000000
+      internalID: 4258217451167483102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_4
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 1789
+        width: 221
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7912ff91fe89dd140800000000000000
+      internalID: 4746117735019127191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_5
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1551
+        width: 482
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e0fbe40d335ada0800000000000000
+      internalID: -5934279964223402481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_6
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 1619
+        width: 346
+        height: 346
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d35597cce905b60800000000000000
+      internalID: 7732855161241287956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_7
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1579
+        width: 87
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae314fbe3231c7b0800000000000000
+      internalID: -5205824449185497425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_8
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1648
+        width: 103
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89cd4866b13c58ac0800000000000000
+      internalID: -3853459383694074728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_9
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1647
+        width: 214
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7092cb2577fdb7950800000000000000
+      internalID: 6447992995093162247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1032
+        width: 496
+        height: 496
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47fdb76b56622830800000000000000
+      internalID: 4044907958100686671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_11
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1508
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5def43ce2c77f69b0800000000000000
+      internalID: -5084713775207743787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_12
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1513
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5121a3ca1301f7b0800000000000000
+      internalID: -5192365481895321249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_13
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1514
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef57ce582b109a30800000000000000
+      internalID: 4219902711048921058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_14
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1513
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2261683be7b48a330800000000000000
+      internalID: 3722308099571586594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_15
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1508
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cc42abb190c4930800000000000000
+      internalID: 4128684973083643031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_16
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 1496
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db944c3b5b0069a0800000000000000
+      internalID: -6241976597054448684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_17
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1492
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07db317254adabf20800000000000000
+      internalID: 3439301255993998704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_18
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1502
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c91ecd4d1af95d0800000000000000
+      internalID: -3053544086722995047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_19
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1502
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ef9e918497ea5c0800000000000000
+      internalID: -4202288051710722484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_20
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1492
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f94e35215c7bfbd0800000000000000
+      internalID: -2595344072289924615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_21
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 1371
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4563b94eb099721a0800000000000000
+      internalID: -6834325633152371116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_22
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1060
+        width: 442
+        height: 440
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256edac9375a89d50800000000000000
+      internalID: 6744322357955782226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1371
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af4c95cd894bffd0800000000000000
+      internalID: -2307169510842675288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_24
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 1064
+        width: 432
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9453cab76c703180800000000000000
+      internalID: -9137666858977897315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_25
+      rect:
+        serializedVersion: 2
+        x: 1587
+        y: 1062
+        width: 447
+        height: 417
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efea812d39f59d270800000000000000
+      internalID: 8275750878759661310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_26
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1348
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fc2dabce60902d0800000000000000
+      internalID: -3312108437137862773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_27
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1348
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d2ad6be42c2d9e0800000000000000
+      internalID: -1598001274432115308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_28
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1324
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c83831ec91b1620800000000000000
+      internalID: 2745816770693794901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_29
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1324
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604148e5e8299ced0800000000000000
+      internalID: -2393220586801982458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_30
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1299
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35b0abfb7dc47f70800000000000000
+      internalID: 9184191472501568827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_31
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1299
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec0f55a15aa8ff70800000000000000
+      internalID: 9221307504684633317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_32
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 1259
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3df8e36744b53c80800000000000000
+      internalID: -8343564515922084549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_33
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 1259
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a442b75267c447ea0800000000000000
+      internalID: -5875987543492975542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_34
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1274
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646f60c6ef6e85140800000000000000
+      internalID: 4708767390824330822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_35
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1274
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f018c2045a052e980800000000000000
+      internalID: -8511151675100331761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_36
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1249
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae43883968e84f80800000000000000
+      internalID: -8121986389345349976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_37
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 1249
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847c6e3196d8f25c0800000000000000
+      internalID: -4238013241887373496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_38
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 1225
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b9c81b6266328d0800000000000000
+      internalID: -2872339820958671979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_39
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 1225
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9008d882975fa0b00800000000000000
+      internalID: 795718184904523785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_40
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1200
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9914399b39f6240800000000000000
+      internalID: 4787207354166909430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_41
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1200
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56635cd0bf2fca650800000000000000
+      internalID: 6245633943337776741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_42
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 1177
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc2799ab9df4ce20800000000000000
+      internalID: 3370097266186988728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_43
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 1177
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5815b7b0d19689130800000000000000
+      internalID: 3573721877786087813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_44
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1058
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8397f3c626d31e60800000000000000
+      internalID: 7931918830714459019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_45
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 1049
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c4b0c8aa788f3d0800000000000000
+      internalID: -3172636770918773657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_46
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1049
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceab7ce81f9cd1f20800000000000000
+      internalID: 3395091733426977516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_47
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1058
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc443f2f882e6750800000000000000
+      internalID: 6300017524175293644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_48
+      rect:
+        serializedVersion: 2
+        x: 1259
+        y: 1031
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb6b5ba5cbf56920800000000000000
+      internalID: 2983067154604846030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_49
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1043
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2eee65554a8a8ba0800000000000000
+      internalID: -6085899916047094225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_50
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 1039
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fd41ec5cd31eef0800000000000000
+      internalID: -80715398540632305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_51
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1038
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766d971de4ac09860800000000000000
+      internalID: 7534744616461522535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_52
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 1039
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4448854943d6b40800000000000000
+      internalID: 5435058137050924263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_53
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 1043
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b5c7e757ca5d930800000000000000
+      internalID: 4167426650834492167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_54
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 653
+        width: 444
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a934f45c02ec1f210800000000000000
+      internalID: 1365098802214552474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_55
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 531
+        width: 178
+        height: 474
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa34125aa90165e0800000000000000
+      internalID: -1918241339156972890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_56
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 515
+        width: 493
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43297ba57c5bd0f0800000000000000
+      internalID: -1091176824249441457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_57
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 515
+        width: 420
+        height: 506
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c46dc3a183db3f0800000000000000
+      internalID: -883488266553766813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_58
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 49
+        width: 458
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecaf8dcc607b6750800000000000000
+      internalID: 6299252116415294690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_59
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 19
+        width: 421
+        height: 484
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e665ad0635dee30800000000000000
+      internalID: 4534372075277020801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_60
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 3
+        width: 470
+        height: 502
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ce5dab7ef257a90800000000000000
+      internalID: -7316889347274970075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrivalShapes_61
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 50
+        width: 452
+        height: 412
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f300650cf200efbd0800000000000000
+      internalID: -2594636130228502465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ArrivalShapes_0: -3046554714979073812
+      ArrivalShapes_1: 5737240622036477405
+      ArrivalShapes_10: 4044907958100686671
+      ArrivalShapes_11: -5084713775207743787
+      ArrivalShapes_12: -5192365481895321249
+      ArrivalShapes_13: 4219902711048921058
+      ArrivalShapes_14: 3722308099571586594
+      ArrivalShapes_15: 4128684973083643031
+      ArrivalShapes_16: -6241976597054448684
+      ArrivalShapes_17: 3439301255993998704
+      ArrivalShapes_18: -3053544086722995047
+      ArrivalShapes_19: -4202288051710722484
+      ArrivalShapes_2: 8963979676383538609
+      ArrivalShapes_20: -2595344072289924615
+      ArrivalShapes_21: -6834325633152371116
+      ArrivalShapes_22: 6744322357955782226
+      ArrivalShapes_23: -2307169510842675288
+      ArrivalShapes_24: -9137666858977897315
+      ArrivalShapes_25: 8275750878759661310
+      ArrivalShapes_26: -3312108437137862773
+      ArrivalShapes_27: -1598001274432115308
+      ArrivalShapes_28: 2745816770693794901
+      ArrivalShapes_29: -2393220586801982458
+      ArrivalShapes_3: 4258217451167483102
+      ArrivalShapes_30: 9184191472501568827
+      ArrivalShapes_31: 9221307504684633317
+      ArrivalShapes_32: -8343564515922084549
+      ArrivalShapes_33: -5875987543492975542
+      ArrivalShapes_34: 4708767390824330822
+      ArrivalShapes_35: -8511151675100331761
+      ArrivalShapes_36: -8121986389345349976
+      ArrivalShapes_37: -4238013241887373496
+      ArrivalShapes_38: -2872339820958671979
+      ArrivalShapes_39: 795718184904523785
+      ArrivalShapes_4: 4746117735019127191
+      ArrivalShapes_40: 4787207354166909430
+      ArrivalShapes_41: 6245633943337776741
+      ArrivalShapes_42: 3370097266186988728
+      ArrivalShapes_43: 3573721877786087813
+      ArrivalShapes_44: 7931918830714459019
+      ArrivalShapes_45: -3172636770918773657
+      ArrivalShapes_46: 3395091733426977516
+      ArrivalShapes_47: 6300017524175293644
+      ArrivalShapes_48: 2983067154604846030
+      ArrivalShapes_49: -6085899916047094225
+      ArrivalShapes_5: -5934279964223402481
+      ArrivalShapes_50: -80715398540632305
+      ArrivalShapes_51: 7534744616461522535
+      ArrivalShapes_52: 5435058137050924263
+      ArrivalShapes_53: 4167426650834492167
+      ArrivalShapes_54: 1365098802214552474
+      ArrivalShapes_55: -1918241339156972890
+      ArrivalShapes_56: -1091176824249441457
+      ArrivalShapes_57: -883488266553766813
+      ArrivalShapes_58: 6299252116415294690
+      ArrivalShapes_59: 4534372075277020801
+      ArrivalShapes_6: 7732855161241287956
+      ArrivalShapes_60: -7316889347274970075
+      ArrivalShapes_61: -2594636130228502465
+      ArrivalShapes_7: -5205824449185497425
+      ArrivalShapes_8: -3853459383694074728
+      ArrivalShapes_9: 6447992995093162247
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

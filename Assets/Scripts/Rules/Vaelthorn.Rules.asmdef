@@ -1,0 +1,6 @@
+{
+    "name": "Vaelthorn.Rules",
+    "rootNamespace": "Vaelthorn.Rules",
+    "autoReferenced": true,
+    "noEngineReferences": true
+}

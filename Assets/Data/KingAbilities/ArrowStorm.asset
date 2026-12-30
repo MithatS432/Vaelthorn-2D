@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 126839a1336c9214187081f59a8f3707, type: 3}
+  m_Name: ArrowStorm
+  m_EditorClassIdentifier: Vaelthorn.Game::Vaelthorn.Game.KingAbilityData
+  ability: 5
+  displayName: Arrow Storm
+  description: Every unit on your rival's side loses {0} power, but never drops below 1. Heroes are safe.
+  prompt: Click your king's power again to let the arrows fly
+  art: {fileID: 21300000, guid: 3a5b2132a62af3e4a9cde58def177a14, type: 3}
+  sound: {fileID: 8300000, guid: 842802ef3e1117841b063fe818db58ce, type: 3}

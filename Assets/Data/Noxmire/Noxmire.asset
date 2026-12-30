@@ -1,0 +1,384 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17d0b580fe6c92e488f06225f0932d62, type: 3}
+  m_Name: Noxmire
+  m_EditorClassIdentifier: Vaelthorn.Game::Vaelthorn.Game.KingdomData
+  shortName: Noxmire
+  displayName: Noxmire Dominion
+  playstyle: Curses its enemies and calls back the dead.
+  primary: {r: 0.29411766, g: 0.12156863, b: 0.5254902, a: 1}
+  accent: {r: 0.9098039, g: 0.8666667, b: 0.76862746, a: 1}
+  banner: {fileID: 21300000, guid: 72b55a30863a52447816b59c9017e531, type: 3}
+  ruler: {fileID: 21300000, guid: a1dff9b82caf1d74fa49888b70d134bb, type: 3}
+  emblem: {fileID: 21300000, guid: 8c68415e26c9d9841b5d377300dd59d1, type: 3}
+  faceCenter: {x: 0.53, y: 0.785}
+  faceWidth: 0.4
+  cards:
+  - name: Abbess Nerissa
+    kind: 1
+    row: 1
+    power: 8
+    pair: 0
+    skill: 15
+    skillText: Gains 1 power for each soldier in your discard pile, up to {0}.
+    quote: Every bell I ring is somebody's name.
+    art: {fileID: 21300000, guid: 8b24e6e6338e97942aef4d8a72719bff, type: 3}
+  - name: Lady Vespera
+    kind: 1
+    row: 2
+    power: 9
+    pair: 0
+    skill: 14
+    skillText: Drains {0} power from your rival's strongest troop and keeps it.
+    quote: Such a strong heart. May I?
+    art: {fileID: 21300000, guid: 632a64b7227dad64a902841b2616cbc0, type: 3}
+  - name: The Gravekeeper
+    kind: 1
+    row: 0
+    power: 10
+    pair: 0
+    skill: 13
+    skillText: Your strongest fallen soldier with {0} power or less rises from the discard pile.
+    quote: I bury them deep, but never too deep.
+    art: {fileID: 21300000, guid: da92fb11398b3c847bbb6ec8c2b059b3, type: 3}
+  - name: Hollow King
+    kind: 1
+    row: 0
+    power: 12
+    pair: 0
+    skill: 16
+    skillText: Your rival's troops lose all the power they gained. Partners still double each other.
+    quote: You bring banners and runes. I bring silence.
+    art: {fileID: 21300000, guid: f9e3292ef818e86408025762fb06be8a, type: 3}
+  - name: Gravedigger Soldier
+    kind: 0
+    row: 0
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I dug this one for you. Try it.
+    art: {fileID: 21300000, guid: ce22b253740c87b45802082972e3c0af, type: 3}
+  - name: Censer Monk
+    kind: 0
+    row: 0
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Breathe in. It only hurts while you live.
+    art: {fileID: 21300000, guid: 1be86737d1729b34a92baf5fbbe9d363, type: 3}
+  - name: Hollow Spearman
+    kind: 0
+    row: 0
+    power: 4
+    pair: 19
+    skill: 0
+    skillText: 
+    quote: The legion marches. I fill the empty place.
+    art: {fileID: 21300000, guid: 7e3dd31adf75ee0429335b69f7df95b4, type: 3}
+  - name: Gravebound Legion
+    kind: 0
+    row: 0
+    power: 4
+    pair: 19
+    skill: 0
+    skillText: 
+    quote: We died for the king once. Once was not enough.
+    art: {fileID: 21300000, guid: 30723855d0362374aaccbcaddee47ef3, type: 3}
+  - name: Bone Shieldbearer
+    kind: 0
+    row: 0
+    power: 5
+    pair: 20
+    skill: 0
+    skillText: 
+    quote: This shield knew my grandfather. It is my grandfather.
+    art: {fileID: 21300000, guid: 64722bd8f5021ad43b48bb3f018ba69e, type: 3}
+  - name: Tomb Sentinel
+    kind: 0
+    row: 0
+    power: 5
+    pair: 20
+    skill: 0
+    skillText: 
+    quote: He guards the door. I guard what is behind it.
+    art: {fileID: 21300000, guid: 7472487e10a256d4ea03eef30debd17b, type: 3}
+  - name: Wraith Blade
+    kind: 0
+    row: 0
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I forgot my name. I kept the sword.
+    art: {fileID: 21300000, guid: ed866b69283be4b409e3b6c755655da2, type: 3}
+  - name: Shackled Ghoul
+    kind: 0
+    row: 0
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The chain is for your sake, not mine.
+    art: {fileID: 21300000, guid: 3eb42af2b8732dc4eab6934ffc96d452, type: 3}
+  - name: Crypt Knight
+    kind: 0
+    row: 0
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: My oath outlived my heart.
+    art: {fileID: 21300000, guid: ba588ae4ca90d914c90c521a68c4dab2, type: 3}
+  - name: Reaper Guard
+    kind: 0
+    row: 0
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Do not run. I am never in a hurry.
+    art: {fileID: 21300000, guid: 7326d57e9ce997148b4c732861fb9f75, type: 3}
+  - name: Crow Caller
+    kind: 0
+    row: 1
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: They are already circling. They know.
+    art: {fileID: 21300000, guid: 4e67dc59fa787614598cce7a576b41c3, type: 3}
+  - name: Candle Witch
+    kind: 0
+    row: 1
+    power: 3
+    pair: 21
+    skill: 0
+    skillText: 
+    quote: When the flame bends, somebody is standing there.
+    art: {fileID: 21300000, guid: f5ec0dafced3e6e4184cede0f7236489, type: 3}
+  - name: Shadow Javelineer
+    kind: 0
+    row: 1
+    power: 3
+    pair: 21
+    skill: 0
+    skillText: 
+    quote: She lights the candle. I throw what it casts.
+    art: {fileID: 21300000, guid: 4cff1633845d8af4b8c1222c56f35181, type: 3}
+  - name: Bone Archer
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I have plenty of arrows. I count my ribs.
+    art: {fileID: 21300000, guid: a34b542fc0cfb414d9bf53833451dd88, type: 3}
+  - name: Plague Alchemist
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The cure? I had not thought about that.
+    art: {fileID: 21300000, guid: bfccbc5d6a417574dad956ce1fa11598, type: 3}
+  - name: Soulbound Hexer
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Lend me your name for a moment.
+    art: {fileID: 21300000, guid: 1a20d706d6870514f98447aca87b2240, type: 3}
+  - name: Spectral Longbowman
+    kind: 0
+    row: 1
+    power: 5
+    pair: 22
+    skill: 0
+    skillText: 
+    quote: The arrow passes through walls. So do I.
+    art: {fileID: 21300000, guid: 12f5a28ecf2f320448b35ca129532c97, type: 3}
+  - name: Gargoyle Sniper
+    kind: 0
+    row: 1
+    power: 5
+    pair: 22
+    skill: 0
+    skillText: 
+    quote: I have not moved in two hundred years. I can wait.
+    art: {fileID: 21300000, guid: e5608ad23334a0541b894a2f1020a827, type: 3}
+  - name: Banshee Singer
+    kind: 0
+    row: 1
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: This song has only one listener.
+    art: {fileID: 21300000, guid: 62d2db285776e69458793525b209c98f, type: 3}
+  - name: Death Rider Archer
+    kind: 0
+    row: 1
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: My horse died first. He was better prepared.
+    art: {fileID: 21300000, guid: 4beb2d7206f6a2145b17083a20b38921, type: 3}
+  - name: Soul Lantern Wagon
+    kind: 0
+    row: 2
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Follow the light. Everyone does, in the end.
+    art: {fileID: 21300000, guid: 1c87bd00ca9459043bc6277cfabfa201, type: 3}
+  - name: Phantom Hearse
+    kind: 0
+    row: 2
+    power: 4
+    pair: 23
+    skill: 0
+    skillText: 
+    quote: The bell has rung. Get in.
+    art: {fileID: 21300000, guid: 4790514723fe0f944b1094003bba10d1, type: 3}
+  - name: Funeral Bell
+    kind: 0
+    row: 2
+    power: 4
+    pair: 23
+    skill: 0
+    skillText: 
+    quote: It rings before you fall. It is polite that way.
+    art: {fileID: 21300000, guid: 6dda2ec4ca7e42541b5d5f2618581cf1, type: 3}
+  - name: Bone Trebuchet
+    kind: 0
+    row: 2
+    power: 5
+    pair: 24
+    skill: 0
+    skillText: 
+    quote: Built from last year's army.
+    art: {fileID: 21300000, guid: 7b1fad06dc0ce3644b796999e0a27dc3, type: 3}
+  - name: Gargoyle Ballista
+    kind: 0
+    row: 2
+    power: 5
+    pair: 24
+    skill: 0
+    skillText: 
+    quote: It chooses its own targets. We just load it.
+    art: {fileID: 21300000, guid: 210700240f34d524a8ec39621d16913a, type: 3}
+  - name: Plague Mortar
+    kind: 0
+    row: 2
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: It smells worse where it lands.
+    art: {fileID: 21300000, guid: 60af4dca3fd750b4a83e1f5f291d7a2e, type: 3}
+  - name: Coffin Catapult
+    kind: 0
+    row: 2
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: We deliver.
+    art: {fileID: 21300000, guid: 6c616fb8ba1f9284ab3743afa5cdeae3, type: 3}
+  - name: Skull Ram
+    kind: 0
+    row: 2
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: It keeps its eyes on the gate.
+    art: {fileID: 21300000, guid: 344752fc6ab352c4aabd0925c2c2e29f, type: 3}
+  - name: Cathedral Tower
+    kind: 0
+    row: 2
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Evening prayer begins at the top of your wall.
+    art: {fileID: 21300000, guid: 0bb90429f112cf64da87ddafa073160c, type: 3}
+  - name: Bone Colossus
+    kind: 0
+    row: 2
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: A thousand soldiers, standing as one.
+    art: {fileID: 21300000, guid: db9fa20cea8d3e74b960aa7f0ea358c5, type: 3}
+  - name: Mourning Widow
+    kind: 2
+    row: 0
+    power: 1
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: He was a good man. They all were.
+    art: {fileID: 21300000, guid: fb690d989401f2f4f820acc420e6d471, type: 3}
+  - name: Rat Whisperer
+    kind: 2
+    row: 1
+    power: 1
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: They live in your walls. They tell me everything.
+    art: {fileID: 21300000, guid: add32edf5f4a2bc4285fe2aea91c323e, type: 3}
+  - name: Borrowed Face
+    kind: 2
+    row: 0
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: You look tired. I should know. I look like you.
+    art: {fileID: 21300000, guid: d2d7f580fdd2b7d4986c8374105965c3, type: 3}
+  - name: Mirror Thief
+    kind: 2
+    row: 1
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Look closely. One of us is smiling.
+    art: {fileID: 21300000, guid: d450ce182662b274b819bc596c5a7b20, type: 3}
+  - name: Ash Walker
+    kind: 2
+    row: 2
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I came in with the smoke.
+    art: {fileID: 21300000, guid: 99e08c4847986bd438e8ff9a6029eddf, type: 3}
+  abilities:
+  - {fileID: 11400000, guid: f6bdbb47f00139442973d964a5cefbf9, type: 2}
+  - {fileID: 11400000, guid: afe471c8528cd9f46aaf7485beaf6014, type: 2}
+  - {fileID: 11400000, guid: 9314315cdfb3a8549b91649746142805, type: 2}
+  victory: {fileID: 11400000, guid: e1cdfcde5fc6a1449b5b48f9b078b530, type: 2}
+  defeat: {fileID: 11400000, guid: 2015d6f6fa0e5d7418486116dd20807f, type: 2}
+  heroEffect: {fileID: 4659989644291523336, guid: ecd4fbe0324a8754ba52c04a430ba7f8, type: 3}
+  heroSound: {fileID: 8300000, guid: 157061447268f9b4aa7358823c1cb970, type: 3}

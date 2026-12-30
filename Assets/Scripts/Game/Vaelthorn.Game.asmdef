@@ -1,0 +1,11 @@
+{
+    "name": "Vaelthorn.Game",
+    "rootNamespace": "Vaelthorn.Game",
+    "references": [
+        "Vaelthorn.Rules",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "autoReferenced": true
+}

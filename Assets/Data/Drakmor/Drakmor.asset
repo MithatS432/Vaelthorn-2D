@@ -1,0 +1,384 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17d0b580fe6c92e488f06225f0932d62, type: 3}
+  m_Name: Drakmor
+  m_EditorClassIdentifier: Vaelthorn.Game::Vaelthorn.Game.KingdomData
+  shortName: Drakmor
+  displayName: Drakmor Kingdom
+  playstyle: Shields its units and outlasts every blow.
+  primary: {r: 0.16862746, g: 0.35686275, b: 0.54901963, a: 1}
+  accent: {r: 0.7764706, g: 0.8392157, b: 0.9019608, a: 1}
+  banner: {fileID: 21300000, guid: aafefc4f25e7ae2479fa41fb754f1416, type: 3}
+  ruler: {fileID: 21300000, guid: 1067cc4ee7ff8f645af0eb9228eeee7a, type: 3}
+  emblem: {fileID: 21300000, guid: 7629b31d6feb79c4b8559b88227cc33e, type: 3}
+  faceCenter: {x: 0.5, y: 0.735}
+  faceWidth: 0.4
+  cards:
+  - name: Hildrun Runesmith
+    kind: 1
+    row: 1
+    power: 8
+    pair: 0
+    skill: 9
+    skillText: Your weakest troop rises to {0} power.
+    quote: One rune, well cut, is worth a hundred speeches.
+    art: {fileID: 21300000, guid: 7d695d990f2d41645b71aac0f6fcaf5c, type: 3}
+  - name: Sigrun Frostblade
+    kind: 1
+    row: 0
+    power: 9
+    pair: 0
+    skill: 10
+    skillText: Troops in your rival's melee row lose {0} power, but never drop below 1.
+    quote: The cold does not hate you. I might.
+    art: {fileID: 21300000, guid: 799c01f54ff738a4f9b9f1cd8ee79c45, type: 3}
+  - name: Garrum Forgefather
+    kind: 1
+    row: 2
+    power: 10
+    pair: 0
+    skill: 11
+    skillText: Every soldier in your hand gains {0} power.
+    quote: Nobody leaves my forge with a dull blade.
+    art: {fileID: 21300000, guid: 7767b964772a6764a9c9f41732cc7731, type: 3}
+  - name: Borin Stonefist
+    kind: 1
+    row: 0
+    power: 12
+    pair: 0
+    skill: 12
+    skillText: Crushes the weakest troop in your rival's melee row.
+    quote: I had a hammer once. I kept breaking it.
+    art: {fileID: 21300000, guid: 40a17be5bcd5fc348ba5ea0383380bef, type: 3}
+  - name: Forgeborn Smith
+    kind: 0
+    row: 0
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I made your axe. Bring it back.
+    art: {fileID: 21300000, guid: bc0c5a6af5b4406419568a315c25f1fb, type: 3}
+  - name: Iron Flailer
+    kind: 0
+    row: 0
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Stand well behind me. Further.
+    art: {fileID: 21300000, guid: 54fcc2f8c2a65b24ea901b481873749b, type: 3}
+  - name: Frost Pikeman
+    kind: 0
+    row: 0
+    power: 4
+    pair: 13
+    skill: 0
+    skillText: 
+    quote: My beard freezes first. My hands never do.
+    art: {fileID: 21300000, guid: 1e6fbb42239a92949bc8d7a6571257d5, type: 3}
+  - name: Mountain Warden
+    kind: 0
+    row: 0
+    power: 4
+    pair: 13
+    skill: 0
+    skillText: 
+    quote: He watches the pass. I watch him.
+    art: {fileID: 21300000, guid: dc9ddb0f3fc43c244af7718833e0c064, type: 3}
+  - name: Steel Shieldmaiden
+    kind: 0
+    row: 0
+    power: 5
+    pair: 14
+    skill: 0
+    skillText: 
+    quote: Two shields, no gap.
+    art: {fileID: 21300000, guid: e5fe7ee1729716d4bb6b90ce445c53a9, type: 3}
+  - name: Ironwall Guardian
+    kind: 0
+    row: 0
+    power: 5
+    pair: 14
+    skill: 0
+    skillText: 
+    quote: The wall is iron. So is the oath.
+    art: {fileID: 21300000, guid: 83a81552b0dd7ed408bf7c9130cda946, type: 3}
+  - name: Hammer Vanguard
+    kind: 0
+    row: 0
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Every problem has a head.
+    art: {fileID: 21300000, guid: 65a646488f76e7e42a4404be87939b18, type: 3}
+  - name: Runeaxe Warrior
+    kind: 0
+    row: 0
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The rune says 'come closer'.
+    art: {fileID: 21300000, guid: ba4dc19d57dd397448dec297d301c209, type: 3}
+  - name: Bearhide Berserker
+    kind: 0
+    row: 0
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The bear lost. It was close.
+    art: {fileID: 21300000, guid: 3731e2203ea4d4043a4b43eae8aa00a2, type: 3}
+  - name: Stone Golem
+    kind: 0
+    row: 0
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: ...
+    art: {fileID: 21300000, guid: 19297f19449e6f2478871440ea9fe21b, type: 3}
+  - name: Whitecloak Scout
+    kind: 0
+    row: 1
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Snow remembers every step. I read it.
+    art: {fileID: 21300000, guid: 650b8ab07c6c1004ea25d650b37f49d4, type: 3}
+  - name: Runestone Slinger
+    kind: 0
+    row: 1
+    power: 3
+    pair: 15
+    skill: 0
+    skillText: 
+    quote: He throws the axe. I throw the thunder.
+    art: {fileID: 21300000, guid: 0f0d2dbe29a9b9642aaafb47b0402e7b, type: 3}
+  - name: Axe Thrower
+    kind: 0
+    row: 1
+    power: 3
+    pair: 15
+    skill: 0
+    skillText: 
+    quote: I brought twelve. I plan to walk home light.
+    art: {fileID: 21300000, guid: 221033189bb1c4f499dadc800d6a07d3, type: 3}
+  - name: Rampart Crossbow
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The wall is high and I am patient.
+    art: {fileID: 21300000, guid: cc265ed7e48fcef4884373bfd624e078, type: 3}
+  - name: Snowcliff Huntress
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I tracked a wolf for nine days. You are easier.
+    art: {fileID: 21300000, guid: 4b96a20bf14a54d44b916026fe28a2ac, type: 3}
+  - name: Ice Harpooner
+    kind: 0
+    row: 1
+    power: 4
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I have pulled bigger things out of colder water.
+    art: {fileID: 21300000, guid: 04c6240b83ce3f54abfce6c589be8c8f, type: 3}
+  - name: Frostbolt Marksman
+    kind: 0
+    row: 1
+    power: 5
+    pair: 16
+    skill: 0
+    skillText: 
+    quote: Aim for the breath in the air.
+    art: {fileID: 21300000, guid: 6c7c0ec985aab954daff09d38a4711cb, type: 3}
+  - name: Ibex Rider Archer
+    kind: 0
+    row: 1
+    power: 5
+    pair: 16
+    skill: 0
+    skillText: 
+    quote: Shout when you are ready. The echo will tell me where.
+    art: {fileID: 21300000, guid: 77a9b752d7248a841b557a80fed58c88, type: 3}
+  - name: Hand Cannoneer
+    kind: 0
+    row: 1
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: WHAT? You will have to speak up.
+    art: {fileID: 21300000, guid: 96908af7d3e7bc440bfa0f74377507c7, type: 3}
+  - name: Blizzard Caller
+    kind: 0
+    row: 1
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: I only ask. The mountain decides how much.
+    art: {fileID: 21300000, guid: fd094831a4881434f9d1ea2ca70135bb, type: 3}
+  - name: Forge Wagon
+    kind: 0
+    row: 2
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: A cold forge wins nothing, so we took it along.
+    art: {fileID: 21300000, guid: 3544d6cd935d73f4e85b3d3f1bc8bcf3, type: 3}
+  - name: Stoneborer Drill
+    kind: 0
+    row: 2
+    power: 4
+    pair: 17
+    skill: 0
+    skillText: 
+    quote: They guard the gate. We come up in the kitchen.
+    art: {fileID: 21300000, guid: 5052b0a44c7bf4f489fc26fade5ff5d0, type: 3}
+  - name: Frost Ballista
+    kind: 0
+    row: 2
+    power: 4
+    pair: 17
+    skill: 0
+    skillText: 
+    quote: It shoots straighter below zero.
+    art: {fileID: 21300000, guid: 069bea79d93cd09479420d9af89a004d, type: 3}
+  - name: Anvil Ram
+    kind: 0
+    row: 2
+    power: 5
+    pair: 18
+    skill: 0
+    skillText: 
+    quote: It was the biggest anvil we had. Now it travels.
+    art: {fileID: 21300000, guid: 0210a39f39e63c94899b19f4f53b670d, type: 3}
+  - name: Runestone Trebuchet
+    kind: 0
+    row: 2
+    power: 5
+    pair: 18
+    skill: 0
+    skillText: 
+    quote: Read it quickly. It is coming towards you.
+    art: {fileID: 21300000, guid: caf35eec513cfa54584223035e1a513f, type: 3}
+  - name: Avalanche Catapult
+    kind: 0
+    row: 2
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: We only throw the first stone.
+    art: {fileID: 21300000, guid: 4614cbfe79b81da4fbb2d39b6ff46cb7, type: 3}
+  - name: Iron Siege Tower
+    kind: 0
+    row: 2
+    power: 6
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: It creaks, it groans, it arrives.
+    art: {fileID: 21300000, guid: b8ae3f8a96984f54db000a522f4bf964, type: 3}
+  - name: War Mammoth
+    kind: 0
+    row: 2
+    power: 7
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: She never forgets a face, or a wall.
+    art: {fileID: 21300000, guid: 8faa34e698fefe64f849291c581eeacf, type: 3}
+  - name: Mountainbreaker Cannon
+    kind: 0
+    row: 2
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: We tested it once. That is why there is a valley.
+    art: {fileID: 21300000, guid: 4545660fba554d84bb1dcdc19125c5da, type: 3}
+  - name: Mountain Colossus
+    kind: 0
+    row: 2
+    power: 8
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The mountain got tired of waiting.
+    art: {fileID: 21300000, guid: 8bac2beefb14a6b419d2faf3afe92a64, type: 3}
+  - name: Blizzard Courier
+    kind: 2
+    row: 1
+    power: 1
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Letters arrive in any weather. Yours came to me.
+    art: {fileID: 21300000, guid: 4fac758e133b1014a91a0007a6ca5ad6, type: 3}
+  - name: Tavern Listener
+    kind: 2
+    row: 0
+    power: 1
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The next round is on me. Tell me about your captain.
+    art: {fileID: 21300000, guid: 93b670f965d11874782e47db354f30d0, type: 3}
+  - name: Stone Ledger
+    kind: 2
+    row: 0
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: Every debt is written down. Yours fills a page.
+    art: {fileID: 21300000, guid: acd81cc97106bd942964177936823662, type: 3}
+  - name: Tunnel Creeper
+    kind: 2
+    row: 1
+    power: 2
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: You post guards on the roads. Good.
+    art: {fileID: 21300000, guid: 9d6ee0eed7d9bc54b9f73345193840ff, type: 3}
+  - name: Icewall Climber
+    kind: 2
+    row: 2
+    power: 3
+    pair: 0
+    skill: 0
+    skillText: 
+    quote: The view from your window is lovely.
+    art: {fileID: 21300000, guid: 9566ba1912410454cb123c82d79cac03, type: 3}
+  abilities:
+  - {fileID: 11400000, guid: 6c81e081844fed143b482bd533f2d4bf, type: 2}
+  - {fileID: 11400000, guid: 15a6cf2b619e9f1488982d6e75601f7a, type: 2}
+  - {fileID: 11400000, guid: 41e852e69c097fd409eb5167c2e94393, type: 2}
+  victory: {fileID: 11400000, guid: 7271a6a679d83aa4eb10c1f897d32643, type: 2}
+  defeat: {fileID: 11400000, guid: f88a6911476f2b8419aa8ed30430c91a, type: 2}
+  heroEffect: {fileID: 5761675289484040372, guid: c4bc6e7613c2b634eac55efdd0b7eb0b, type: 3}
+  heroSound: {fileID: 8300000, guid: ae4cf851ac6921749bd50fcd47547911, type: 3}
